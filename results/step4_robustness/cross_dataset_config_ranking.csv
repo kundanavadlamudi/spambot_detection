@@ -1,0 +1,7 @@
+feature_set,normalization,roc_auc
+All features,raw,92.675
+No tweet counts,raw,89.67
+Robust,raw,84.095
+All features,per-dataset normalized,80.16499999999999
+No tweet counts,per-dataset normalized,77.58
+Robust,per-dataset normalized,68.285

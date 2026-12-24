@@ -1,0 +1,14 @@
+dataset,account_type,accounts,percent_correct
+Cresci-17,traditional_spambots_3,403,95.78
+Cresci-15,TWT,845,96.33
+Cresci-17,social_spambots_3,464,96.98
+Cresci-17,social_spambots_1,991,97.48
+Cresci-15,TFP,469,98.72
+Cresci-17,traditional_spambots_2,100,99.0
+Cresci-17,genuine_accounts,3474,99.08
+Cresci-15,E13,1481,99.19
+Cresci-17,social_spambots_2,3457,99.6
+Cresci-15,INT,1337,99.7
+Cresci-17,traditional_spambots_1,1000,99.9
+Cresci-15,FSF,1169,100.0
+Cresci-17,traditional_spambots_4,1128,100.0

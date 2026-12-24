@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+       Human     0.9778    0.9896    0.9837      3474
+         Bot     0.9967    0.9928    0.9948     10894
+
+    accuracy                         0.9921     14368
+   macro avg     0.9872    0.9912    0.9892     14368
+weighted avg     0.9921    0.9921    0.9921     14368

@@ -1,0 +1,12 @@
+dataset,account_type,accounts_in_users_file,tweet_rows,accounts_with_tweets,rows_with_empty_user_id
+Cresci-15,E13,1481,2068037,1481,0
+Cresci-15,FSF,1169,22910,1159,0
+Cresci-15,INT,1337,58925,1325,0
+Cresci-15,TFP,469,563693,465,0
+Cresci-15,TWT,845,114192,718,0
+Cresci-17,fake_followers,3351,196027,3202,0
+Cresci-17,genuine_accounts,3474,2839362,1083,1
+Cresci-17,social_spambots_1,991,1610034,991,0
+Cresci-17,social_spambots_2,3457,428542,3457,0
+Cresci-17,social_spambots_3,464,1418557,464,0
+Cresci-17,traditional_spambots_1,1000,145094,1000,0

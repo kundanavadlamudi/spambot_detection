@@ -1,0 +1,14 @@
+dataset_source,account_type,shared
+Cresci-15,E13,0.0
+Cresci-15,FSF,0.0
+Cresci-15,INT,0.0
+Cresci-15,TFP,0.0
+Cresci-15,TWT,0.0
+Cresci-17,genuine_accounts,0.0
+Cresci-17,social_spambots_1,0.0
+Cresci-17,social_spambots_2,0.0
+Cresci-17,social_spambots_3,0.0
+Cresci-17,traditional_spambots_1,0.0
+Cresci-17,traditional_spambots_2,0.0
+Cresci-17,traditional_spambots_3,0.032
+Cresci-17,traditional_spambots_4,0.0

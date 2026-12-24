@@ -1,0 +1,4 @@
+feature,reason
+default_profile,constant (one unique value)
+profile_use_background_image,constant (one unique value)
+has_profile_image,constant (one unique value)

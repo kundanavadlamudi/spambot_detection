@@ -1,0 +1,13 @@
+direction,test_version,model,test_rows,accuracy,f1,bot_recall,human_recall,roc_auc
+Cresci-15 -> Cresci-17,full,LightGBM,11017,57.86,55.99,39.16,98.45,91.39
+Cresci-15 -> Cresci-17,full,Random Forest,11017,49.81,43.45,28.16,96.83,74.31
+Cresci-15 -> Cresci-17,full,XGBoost,11017,59.71,58.54,41.55,99.14,92.51
+Cresci-15 -> Cresci-17,clean,LightGBM,11017,57.86,55.99,39.16,98.45,91.39
+Cresci-15 -> Cresci-17,clean,Random Forest,11017,49.81,43.45,28.16,96.83,74.31
+Cresci-15 -> Cresci-17,clean,XGBoost,11017,59.71,58.54,41.55,99.14,92.51
+Cresci-17 -> Cresci-15,full,LightGBM,5301,87.51,90.33,92.24,79.38,93.96
+Cresci-17 -> Cresci-15,full,Random Forest,5301,88.08,90.53,90.12,84.56,94.85
+Cresci-17 -> Cresci-15,full,XGBoost,5301,87.29,90.31,93.76,76.15,93.51
+Cresci-17 -> Cresci-15,clean,LightGBM,5301,87.51,90.33,92.24,79.38,93.96
+Cresci-17 -> Cresci-15,clean,Random Forest,5301,88.08,90.53,90.12,84.56,94.85
+Cresci-17 -> Cresci-15,clean,XGBoost,5301,87.29,90.31,93.76,76.15,93.51

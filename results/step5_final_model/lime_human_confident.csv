@@ -1,0 +1,11 @@
+feature_rule,weight
+favourites_count > 37.75,-0.5258749970199743
+retweet_ratio <= 0.00,-0.2979335057309495
+0.24 < followers_friends_ratio <= 0.93,-0.13081069374175572
+44.00 < friends_count <= 245.00,-0.11231839084207641
+mention_ratio <= 0.00,0.08892232556307213
+avg_word_count <= 0.00,-0.07290165491592622
+avg_tweet_length <= 0.00,-0.07074922664931449
+hashtag_ratio <= 0.00,0.06443851442892437
+statuses_count > 1881.00,-0.05312570850676982
+username_digit_ratio <= 0.00,0.04195901238357752

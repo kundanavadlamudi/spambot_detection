@@ -1,0 +1,32 @@
+SPAMBOT DETECTION DATASET ANALYSIS SUMMARY
+======================================================================
+
+ACCOUNT SUMMARY
+--------------------------------------------------
+Total accounts: 19669
+Total human accounts: 5424
+Total bot accounts: 14245
+
+CLASS DISTRIBUTION
+--------------------------------------------------
+Human accounts: 27.58%
+Bot accounts: 72.42%
+
+DATASET SIZE
+--------------------------------------------------
+Cresci-15 accounts: 5301
+Cresci-17 accounts: 14368
+
+TWEET SUMMARY
+--------------------------------------------------
+Cresci-15 tweets: 2827757
+Cresci-17 tweets: 6637616
+Total tweets: 9465373
+
+DATASET SIZE OBSERVATION
+--------------------------------------------------
+Cresci-17 contains more accounts than Cresci-15.
+
+CLASS IMBALANCE OBSERVATION
+--------------------------------------------------
+The combined dataset has noticeable human/bot class imbalance.

@@ -1,0 +1,17 @@
+direction,feature_set,method,0,1,2,5,10,15,25
+C15 -> C17,F26 (current final),source+target,,95.56,96.58,97.68,98.11,98.3,98.69
+C15 -> C17,F26 (current final),source+target (weight 10),,96.02,96.87,97.92,98.21,98.43,98.72
+C15 -> C17,F26 (current final),source-only,53.29,,,,,,
+C15 -> C17,F26 (current final),target-only,,96.2,97.57,98.26,98.49,98.55,98.72
+C15 -> C17,P17+NEW (profile-only),source+target,,88.75,93.57,96.3,97.05,97.34,97.77
+C15 -> C17,P17+NEW (profile-only),source+target (weight 10),,89.86,94.36,96.68,97.31,97.6,98.0
+C15 -> C17,P17+NEW (profile-only),source-only,42.16,,,,,,
+C15 -> C17,P17+NEW (profile-only),target-only,,96.29,97.4,97.93,98.1,98.22,98.36
+C17 -> C15,F26 (current final),source+target,,93.48,94.78,96.59,97.51,97.99,98.48
+C17 -> C15,F26 (current final),source+target (weight 10),,94.02,95.35,96.88,97.65,98.06,98.64
+C17 -> C15,F26 (current final),source-only,88.4,,,,,,
+C17 -> C15,F26 (current final),target-only,,97.76,96.54,98.03,98.51,98.52,98.94
+C17 -> C15,P17+NEW (profile-only),source+target,,90.99,92.32,93.59,94.63,95.26,95.81
+C17 -> C15,P17+NEW (profile-only),source+target (weight 10),,91.43,92.96,94.13,95.13,95.75,96.36
+C17 -> C15,P17+NEW (profile-only),source-only,88.04,,,,,,
+C17 -> C15,P17+NEW (profile-only),target-only,,96.61,96.32,97.74,98.02,97.84,98.41

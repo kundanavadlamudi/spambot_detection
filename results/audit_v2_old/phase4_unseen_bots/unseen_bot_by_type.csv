@@ -1,0 +1,61 @@
+feature_set,method,held_out_type,recall_at_5pct_fpr,test_human_fpr_at_5,recall_at_1pct_fpr,test_human_fpr_at_1,auc_vs_test_humans
+F26 (current final),IsolationForest (humans only),FSF,1.63,5.71,0.0,1.94,57.29
+F26 (current final),IsolationForest (humans only),INT,0.12,5.71,0.0,1.94,47.98
+F26 (current final),IsolationForest (humans only),TWT,8.36,5.71,0.28,1.94,70.65
+F26 (current final),IsolationForest (humans only),social_spambots_1,17.66,5.71,1.04,1.94,80.12
+F26 (current final),IsolationForest (humans only),social_spambots_2,0.12,5.71,0.07,1.94,82.35
+F26 (current final),IsolationForest (humans only),social_spambots_3,13.79,5.71,2.59,1.94,89.14
+F26 (current final),IsolationForest (humans only),traditional_spambots_1,58.13,5.71,9.37,1.94,93.33
+F26 (current final),IsolationForest (humans only),traditional_spambots_2,0.0,5.71,0.0,1.94,90.61
+F26 (current final),IsolationForest (humans only),traditional_spambots_3,3.23,5.71,0.82,1.94,71.21
+F26 (current final),IsolationForest (humans only),traditional_spambots_4,0.09,5.71,0.0,1.94,21.97
+F26 (current final),hybrid (max of both),FSF,99.97,5.96,95.61,1.17,99.49
+F26 (current final),hybrid (max of both),INT,98.23,6.08,91.05,1.6,99.29
+F26 (current final),hybrid (max of both),TWT,84.85,5.56,47.97,1.26,95.43
+F26 (current final),hybrid (max of both),social_spambots_1,98.08,6.08,94.01,1.17,99.19
+F26 (current final),hybrid (max of both),social_spambots_2,26.86,6.42,1.33,1.35,90.91
+F26 (current final),hybrid (max of both),social_spambots_3,98.06,5.9,88.08,1.11,98.94
+F26 (current final),hybrid (max of both),traditional_spambots_1,99.67,6.08,87.23,1.11,99.33
+F26 (current final),hybrid (max of both),traditional_spambots_2,97.33,5.96,24.67,1.2,97.5
+F26 (current final),hybrid (max of both),traditional_spambots_3,36.15,6.15,18.44,1.41,79.49
+F26 (current final),hybrid (max of both),traditional_spambots_4,89.07,6.02,9.81,1.11,96.08
+F26 (current final),supervised LightGBM,FSF,100.0,5.47,99.14,1.07,99.89
+F26 (current final),supervised LightGBM,INT,99.43,5.53,94.09,1.44,99.69
+F26 (current final),supervised LightGBM,TWT,90.69,5.19,66.55,0.98,97.27
+F26 (current final),supervised LightGBM,social_spambots_1,98.08,5.34,96.43,1.41,99.51
+F26 (current final),supervised LightGBM,social_spambots_2,73.77,5.35,2.6,1.08,95.21
+F26 (current final),supervised LightGBM,social_spambots_3,99.07,5.93,95.84,1.17,99.56
+F26 (current final),supervised LightGBM,traditional_spambots_1,100.0,5.38,96.97,0.95,99.82
+F26 (current final),supervised LightGBM,traditional_spambots_2,99.33,5.41,68.67,1.02,99.06
+F26 (current final),supervised LightGBM,traditional_spambots_3,43.76,5.44,21.51,1.35,79.82
+F26 (current final),supervised LightGBM,traditional_spambots_4,99.85,5.81,39.8,1.23,98.45
+P17+NEW (profile-only),IsolationForest (humans only),FSF,1.83,6.11,0.31,1.54,68.88
+P17+NEW (profile-only),IsolationForest (humans only),INT,0.42,6.11,0.02,1.54,64.36
+P17+NEW (profile-only),IsolationForest (humans only),TWT,23.75,6.11,2.49,1.54,83.78
+P17+NEW (profile-only),IsolationForest (humans only),social_spambots_1,5.05,6.11,0.43,1.54,65.33
+P17+NEW (profile-only),IsolationForest (humans only),social_spambots_2,8.78,6.11,0.03,1.54,81.89
+P17+NEW (profile-only),IsolationForest (humans only),social_spambots_3,4.24,6.11,1.65,1.54,75.32
+P17+NEW (profile-only),IsolationForest (humans only),traditional_spambots_1,45.07,6.11,2.6,1.54,88.43
+P17+NEW (profile-only),IsolationForest (humans only),traditional_spambots_2,41.0,6.11,0.0,1.54,93.0
+P17+NEW (profile-only),IsolationForest (humans only),traditional_spambots_3,41.6,6.11,5.38,1.54,90.53
+P17+NEW (profile-only),IsolationForest (humans only),traditional_spambots_4,0.36,6.11,0.0,1.54,31.13
+P17+NEW (profile-only),hybrid (max of both),FSF,99.15,5.93,94.9,1.6,99.3
+P17+NEW (profile-only),hybrid (max of both),INT,91.65,6.08,88.23,1.51,98.12
+P17+NEW (profile-only),hybrid (max of both),TWT,89.9,5.78,72.62,1.51,97.04
+P17+NEW (profile-only),hybrid (max of both),social_spambots_1,88.33,5.74,58.46,1.78,95.66
+P17+NEW (profile-only),hybrid (max of both),social_spambots_2,10.88,5.93,1.93,1.63,81.15
+P17+NEW (profile-only),hybrid (max of both),social_spambots_3,38.58,6.12,5.46,1.57,89.46
+P17+NEW (profile-only),hybrid (max of both),traditional_spambots_1,96.83,5.93,85.47,1.53,98.81
+P17+NEW (profile-only),hybrid (max of both),traditional_spambots_2,13.0,5.9,3.0,1.69,88.35
+P17+NEW (profile-only),hybrid (max of both),traditional_spambots_3,47.31,5.93,20.84,1.54,90.01
+P17+NEW (profile-only),hybrid (max of both),traditional_spambots_4,96.37,6.24,27.99,1.47,97.65
+P17+NEW (profile-only),supervised LightGBM,FSF,99.91,5.93,97.09,1.45,99.72
+P17+NEW (profile-only),supervised LightGBM,INT,93.89,5.9,89.18,1.51,98.85
+P17+NEW (profile-only),supervised LightGBM,TWT,93.49,5.32,81.89,1.41,98.09
+P17+NEW (profile-only),supervised LightGBM,social_spambots_1,91.35,5.93,78.24,1.56,96.91
+P17+NEW (profile-only),supervised LightGBM,social_spambots_2,23.03,5.75,3.2,1.38,87.49
+P17+NEW (profile-only),supervised LightGBM,social_spambots_3,66.6,5.41,14.15,1.5,93.74
+P17+NEW (profile-only),supervised LightGBM,traditional_spambots_1,98.3,5.59,92.1,1.23,99.3
+P17+NEW (profile-only),supervised LightGBM,traditional_spambots_2,25.33,5.75,8.0,1.35,88.15
+P17+NEW (profile-only),supervised LightGBM,traditional_spambots_3,41.36,5.53,22.17,1.41,78.26
+P17+NEW (profile-only),supervised LightGBM,traditional_spambots_4,98.97,5.68,71.16,1.51,98.75

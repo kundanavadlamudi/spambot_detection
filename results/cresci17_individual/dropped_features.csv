@@ -1,0 +1,4 @@
+feature,reason
+default_profile,more than 50% missing
+profile_use_background_image,constant (one unique value)
+has_profile_image,constant (one unique value)

@@ -1,0 +1,7 @@
+dataset,feature_set,bot_recall,human_recall,roc_auc
+Cresci-15,All features,80.93,99.4,99.0
+Cresci-15,No tweet counts,77.31,99.23,99.1
+Cresci-15,Robust,80.36,98.38,99.14
+Cresci-17,All features,53.88,99.48,96.55
+Cresci-17,No tweet counts,54.1,99.38,96.29
+Cresci-17,Robust,32.95,97.99,84.62

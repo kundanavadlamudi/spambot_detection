@@ -1,0 +1,6 @@
+datasets/
+results/preprocessing/
+.ipynb_checkpoints/
+__pycache__/
+venv/
+*.zip

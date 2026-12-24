@@ -1,0 +1,61 @@
+feature_set,held_out_type,seed,method,recall_at_5pct_fpr,test_human_fpr_at_5,recall_at_1pct_fpr,test_human_fpr_at_1,auc_vs_test_humans
+P17+NEW (profile-only),FSF,0,general LightGBM,99.83,5.81,96.49,1.29,99.7
+P17+NEW (profile-only),FSF,0,ESC (max of specialists),99.74,5.35,97.6,1.29,99.86
+P17+NEW (profile-only),FSF,0,ESC + general (max),99.74,5.81,97.26,1.47,99.75
+P17+NEW (profile-only),FSF,1,general LightGBM,99.91,5.71,98.03,1.94,99.7
+P17+NEW (profile-only),FSF,1,ESC (max of specialists),100.0,5.9,98.12,1.57,99.74
+P17+NEW (profile-only),FSF,1,ESC + general (max),100.0,5.99,97.95,1.75,99.72
+P17+NEW (profile-only),INT,0,general LightGBM,90.73,5.53,88.48,1.57,98.28
+P17+NEW (profile-only),INT,0,ESC (max of specialists),89.6,5.62,88.63,1.29,98.54
+P17+NEW (profile-only),INT,0,ESC + general (max),89.75,5.71,88.71,1.57,98.45
+P17+NEW (profile-only),INT,1,general LightGBM,95.21,5.9,90.43,1.75,99.09
+P17+NEW (profile-only),INT,1,ESC (max of specialists),92.97,5.53,89.23,1.75,98.74
+P17+NEW (profile-only),INT,1,ESC + general (max),94.61,5.62,89.9,1.75,98.99
+P17+NEW (profile-only),TWT,0,general LightGBM,92.66,4.52,79.64,1.2,98.03
+P17+NEW (profile-only),TWT,0,ESC (max of specialists),93.61,5.07,78.7,1.11,97.93
+P17+NEW (profile-only),TWT,0,ESC + general (max),93.61,4.88,81.54,1.66,98.1
+P17+NEW (profile-only),TWT,1,general LightGBM,93.14,5.35,77.51,1.75,97.73
+P17+NEW (profile-only),TWT,1,ESC (max of specialists),92.43,5.25,72.43,1.57,97.14
+P17+NEW (profile-only),TWT,1,ESC + general (max),93.14,5.35,75.98,1.75,97.3
+P17+NEW (profile-only),social_spambots_1,0,general LightGBM,91.62,4.52,81.94,1.38,97.06
+P17+NEW (profile-only),social_spambots_1,0,ESC (max of specialists),89.3,5.16,53.38,0.74,96.56
+P17+NEW (profile-only),social_spambots_1,0,ESC + general (max),91.42,5.53,80.22,1.47,97.06
+P17+NEW (profile-only),social_spambots_1,1,general LightGBM,91.22,7.19,77.9,2.3,96.83
+P17+NEW (profile-only),social_spambots_1,1,ESC (max of specialists),81.94,5.53,39.76,1.38,95.29
+P17+NEW (profile-only),social_spambots_1,1,ESC + general (max),89.3,5.53,74.47,1.75,96.58
+P17+NEW (profile-only),social_spambots_2,0,general LightGBM,8.3,4.79,1.13,0.92,85.88
+P17+NEW (profile-only),social_spambots_2,0,ESC (max of specialists),6.33,5.71,3.1,1.2,84.34
+P17+NEW (profile-only),social_spambots_2,0,ESC + general (max),5.24,5.44,3.12,1.2,84.16
+P17+NEW (profile-only),social_spambots_2,1,general LightGBM,29.51,5.35,6.48,1.84,88.05
+P17+NEW (profile-only),social_spambots_2,1,ESC (max of specialists),12.93,5.71,4.17,1.75,83.83
+P17+NEW (profile-only),social_spambots_2,1,ESC + general (max),21.81,5.53,5.21,1.94,85.94
+P17+NEW (profile-only),social_spambots_3,0,general LightGBM,29.96,4.98,2.8,1.01,91.14
+P17+NEW (profile-only),social_spambots_3,0,ESC (max of specialists),54.53,5.35,4.31,1.29,92.25
+P17+NEW (profile-only),social_spambots_3,0,ESC + general (max),45.91,5.25,3.23,1.57,91.89
+P17+NEW (profile-only),social_spambots_3,1,general LightGBM,85.99,5.71,34.27,2.12,95.3
+P17+NEW (profile-only),social_spambots_3,1,ESC (max of specialists),71.55,6.45,10.56,1.94,93.39
+P17+NEW (profile-only),social_spambots_3,1,ESC + general (max),79.74,6.64,12.72,1.75,94.0
+P17+NEW (profile-only),traditional_spambots_1,0,general LightGBM,98.3,5.81,90.2,1.01,99.19
+P17+NEW (profile-only),traditional_spambots_1,0,ESC (max of specialists),96.0,5.25,79.0,1.01,98.84
+P17+NEW (profile-only),traditional_spambots_1,0,ESC + general (max),98.0,5.16,87.7,1.11,99.16
+P17+NEW (profile-only),traditional_spambots_1,1,general LightGBM,98.0,5.44,94.0,1.57,99.33
+P17+NEW (profile-only),traditional_spambots_1,1,ESC (max of specialists),96.2,5.99,85.4,2.12,98.59
+P17+NEW (profile-only),traditional_spambots_1,1,ESC + general (max),98.3,5.81,92.3,1.66,99.22
+P17+NEW (profile-only),traditional_spambots_2,0,general LightGBM,23.0,5.44,12.0,1.2,87.96
+P17+NEW (profile-only),traditional_spambots_2,0,ESC (max of specialists),90.0,5.16,25.0,1.29,96.46
+P17+NEW (profile-only),traditional_spambots_2,0,ESC + general (max),62.0,5.53,20.0,1.66,95.66
+P17+NEW (profile-only),traditional_spambots_2,1,general LightGBM,13.0,5.9,9.0,1.75,84.59
+P17+NEW (profile-only),traditional_spambots_2,1,ESC (max of specialists),96.0,5.9,25.0,1.94,96.34
+P17+NEW (profile-only),traditional_spambots_2,1,ESC + general (max),97.0,5.81,21.0,1.84,96.19
+P17+NEW (profile-only),traditional_spambots_3,0,general LightGBM,39.21,4.61,23.57,1.01,74.96
+P17+NEW (profile-only),traditional_spambots_3,0,ESC (max of specialists),45.16,5.07,30.52,1.2,83.3
+P17+NEW (profile-only),traditional_spambots_3,0,ESC + general (max),41.94,5.07,31.27,1.57,82.4
+P17+NEW (profile-only),traditional_spambots_3,1,general LightGBM,39.95,5.44,21.84,1.84,82.34
+P17+NEW (profile-only),traditional_spambots_3,1,ESC (max of specialists),44.42,5.62,31.27,1.75,80.97
+P17+NEW (profile-only),traditional_spambots_3,1,ESC + general (max),44.67,5.53,31.76,1.66,81.8
+P17+NEW (profile-only),traditional_spambots_4,0,general LightGBM,99.82,5.07,84.66,1.11,99.23
+P17+NEW (profile-only),traditional_spambots_4,0,ESC (max of specialists),67.46,5.16,12.85,1.29,95.39
+P17+NEW (profile-only),traditional_spambots_4,0,ESC + general (max),99.47,5.53,80.76,1.57,99.0
+P17+NEW (profile-only),traditional_spambots_4,1,general LightGBM,97.61,5.53,75.71,2.49,98.27
+P17+NEW (profile-only),traditional_spambots_4,1,ESC (max of specialists),79.34,5.99,10.02,1.57,95.3
+P17+NEW (profile-only),traditional_spambots_4,1,ESC + general (max),96.01,6.18,38.74,1.47,97.45

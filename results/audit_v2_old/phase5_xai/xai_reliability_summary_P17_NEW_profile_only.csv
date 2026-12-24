@@ -1,0 +1,7 @@
+model,check,value
+P17_NEW_profile_only,SHAP additivity max abs error (log-odds),0.0
+P17_NEW_profile_only,LIME top-5 Jaccard across 3 seeds (mean),0.725
+P17_NEW_profile_only,LIME local fidelity R2 (mean),0.315
+P17_NEW_profile_only,SHAP-vs-LIME Spearman of |importance| (mean),0.752
+P17_NEW_profile_only,SHAP-vs-LIME top-5 overlap (mean),0.611
+P17_NEW_profile_only,SHAP-vs-LIME sign agreement on top-3 SHAP features,0.975

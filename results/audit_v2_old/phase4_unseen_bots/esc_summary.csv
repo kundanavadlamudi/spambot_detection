@@ -1,0 +1,7 @@
+feature_set,method,recall_at_5pct_fpr,recall_at_1pct_fpr,auc_vs_test_humans
+F26 (current final),ESC (max of specialists),87.64,63.0,95.39
+F26 (current final),ESC + general (max),90.17,66.45,95.65
+F26 (current final),general LightGBM,89.83,66.06,96.63
+P17+NEW (profile-only),ESC (max of specialists),74.97,46.95,94.14
+P17+NEW (profile-only),ESC + general (max),77.08,55.69,94.64
+P17+NEW (profile-only),general LightGBM,70.85,57.3,93.63

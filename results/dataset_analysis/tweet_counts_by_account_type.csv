@@ -1,0 +1,12 @@
+dataset,account_type,label,tweet_count
+cresci15,E13,human,2068037
+cresci15,FSF,bot,22910
+cresci15,INT,bot,58925
+cresci15,TFP,human,563693
+cresci15,TWT,bot,114192
+cresci17,fake_followers,bot,196027
+cresci17,genuine_accounts,human,2839362
+cresci17,social_spambots_1,bot,1610034
+cresci17,social_spambots_2,bot,428542
+cresci17,social_spambots_3,bot,1418557
+cresci17,traditional_spambots_1,bot,145094

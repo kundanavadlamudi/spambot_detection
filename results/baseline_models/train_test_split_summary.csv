@@ -1,0 +1,3 @@
+split,n_rows,n_human,n_bot
+train,15735,4339,11396
+test,3934,1085,2849

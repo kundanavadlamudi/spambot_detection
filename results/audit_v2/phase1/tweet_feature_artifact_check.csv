@@ -1,0 +1,14 @@
+dataset_source,account_type,accounts,label,share_with_tweets,reply_count_equals_tweet_count,mean_reply_ratio,mean_retweet_ratio
+Cresci-15,E13,1481,0,1.0,0.0,0.226,0.305
+Cresci-15,FSF,1169,1,0.991,0.009,-0.009,0.021
+Cresci-15,INT,1337,1,0.991,0.009,-0.009,0.011
+Cresci-15,TFP,469,0,0.991,0.009,0.163,0.254
+Cresci-15,TWT,845,1,0.85,0.159,-0.044,-0.049
+Cresci-17,genuine_accounts,3474,0,0.312,0.688,-0.613,-0.6
+Cresci-17,social_spambots_1,991,1,1.0,0.0,0.002,0.006
+Cresci-17,social_spambots_2,3457,1,1.0,0.0,0.367,0.008
+Cresci-17,social_spambots_3,464,1,1.0,0.0,0.003,0.007
+Cresci-17,traditional_spambots_1,1000,1,1.0,0.0,0.025,0.031
+Cresci-17,traditional_spambots_2,100,1,0.0,1.0,-1.0,-1.0
+Cresci-17,traditional_spambots_3,403,1,0.0,1.0,-1.0,-1.0
+Cresci-17,traditional_spambots_4,1128,1,0.0,1.0,-1.0,-1.0

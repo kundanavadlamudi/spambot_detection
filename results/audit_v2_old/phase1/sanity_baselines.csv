@@ -1,0 +1,5 @@
+model,accuracy,roc_auc
+depth-3 tree on favourites_count,93.36,96.11
+depth-3 tree on followers_friends_ratio,76.23,85.15
+depth-3 tree on statuses_count,85.17,90.67
+always predict bot,66.76,50.0

@@ -1,0 +1,5 @@
+outcome,lime_fidelity_R2,spearman_abs_importance,top5_overlap,top3_sign_agreement,accounts,model
+FN bot missed,0.266,0.755,0.587,0.956,30,P17_NEW_profile_only
+FP human flagged,0.342,0.725,0.644,1.0,18,P17_NEW_profile_only
+TN human,0.276,0.741,0.58,0.989,30,P17_NEW_profile_only
+TP bot,0.385,0.777,0.647,0.967,30,P17_NEW_profile_only

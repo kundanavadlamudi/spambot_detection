@@ -1,0 +1,6 @@
+feature_set,n_features,accuracy,balanced_acc,f1,bot_recall,human_recall,roc_auc,oracle_threshold_bal_acc
+F26 (current final),26,99.07,99.11,99.3,98.99,99.23,99.89,99.17
+P19 profile-only,19,98.54,98.55,98.9,98.52,98.58,99.65,98.65
+"P17 profile-only, no age",17,97.91,97.85,98.43,98.03,97.68,99.51,98.05
+P19+NEW,25,98.55,98.56,98.91,98.52,98.6,99.67,98.69
+P17+NEW,23,98.06,98.03,98.54,98.11,97.95,99.54,98.13

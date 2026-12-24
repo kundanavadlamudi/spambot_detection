@@ -1,0 +1,10 @@
+account_type,accounts,percent_correct
+traditional_spambots_3,403,96.77
+social_spambots_3,464,97.2
+social_spambots_1,991,97.48
+genuine_accounts,3474,98.96
+traditional_spambots_2,100,99.0
+fake_followers,3351,99.61
+social_spambots_2,3457,99.65
+traditional_spambots_1,1000,99.9
+traditional_spambots_4,1128,100.0

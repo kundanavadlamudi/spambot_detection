@@ -1,0 +1,5 @@
+direction,feature_set,normalization,accuracy,balanced_acc,f1,bot_recall,human_recall,roc_auc,oracle_threshold_bal_acc
+C15 -> C17,F26 (current final),per-dataset rank,65.5,65.29,72.33,65.86,64.71,73.25,68.66
+C15 -> C17,P17+NEW,per-dataset rank,70.98,71.7,76.7,69.75,73.66,82.3,73.61
+C17 -> C15,F26 (current final),per-dataset rank,72.91,73.5,76.88,71.26,75.74,81.91,74.43
+C17 -> C15,P17+NEW,per-dataset rank,86.79,84.98,89.79,91.85,78.1,92.79,87.67

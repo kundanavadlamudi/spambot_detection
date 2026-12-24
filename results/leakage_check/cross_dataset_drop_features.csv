@@ -1,0 +1,17 @@
+features_dropped,dropped_list,identity_auc,direction,model,test_rows,accuracy,f1,bot_recall,human_recall,roc_auc
+0,,1.0,Cresci-15 -> Cresci-17,LightGBM,11017,57.86,55.99,39.16,98.45,91.39
+0,,1.0,Cresci-15 -> Cresci-17,Random Forest,11017,49.81,43.45,28.16,96.83,74.31
+0,,1.0,Cresci-17 -> Cresci-15,LightGBM,5301,87.51,90.33,92.24,79.38,93.96
+0,,1.0,Cresci-17 -> Cresci-15,Random Forest,5301,88.08,90.53,90.12,84.56,94.85
+3,"tweet_count, retweet_count, statuses_count",1.0,Cresci-15 -> Cresci-17,LightGBM,11017,55.64,52.61,35.97,98.36,89.35
+3,"tweet_count, retweet_count, statuses_count",1.0,Cresci-15 -> Cresci-17,Random Forest,11017,50.09,44.97,29.79,94.16,69.09
+3,"tweet_count, retweet_count, statuses_count",1.0,Cresci-17 -> Cresci-15,LightGBM,5301,87.74,90.66,94.09,76.82,94.28
+3,"tweet_count, retweet_count, statuses_count",1.0,Cresci-17 -> Cresci-15,Random Forest,5301,86.7,89.61,90.75,79.74,95.07
+5,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day",1.0,Cresci-15 -> Cresci-17,LightGBM,11017,71.99,77.95,72.32,71.27,79.3
+5,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day",1.0,Cresci-15 -> Cresci-17,Random Forest,11017,59.66,70.39,70.04,37.13,54.66
+5,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day",1.0,Cresci-17 -> Cresci-15,LightGBM,5301,87.36,90.25,92.54,78.46,93.0
+5,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day",1.0,Cresci-17 -> Cresci-15,Random Forest,5301,87.19,89.92,90.33,81.79,94.1
+8,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day, has_banner, friends_count, account_age_days",1.0,Cresci-15 -> Cresci-17,LightGBM,11017,83.24,87.93,89.1,70.52,89.59
+8,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day, has_banner, friends_count, account_age_days",1.0,Cresci-15 -> Cresci-17,Random Forest,11017,72.26,81.79,90.96,31.66,83.64
+8,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day, has_banner, friends_count, account_age_days",1.0,Cresci-17 -> Cresci-15,LightGBM,5301,80.17,83.85,81.41,78.05,83.41
+8,"tweet_count, retweet_count, statuses_count, followers_friends_ratio, statuses_per_day, has_banner, friends_count, account_age_days",1.0,Cresci-17 -> Cresci-15,Random Forest,5301,84.17,87.72,89.41,75.18,89.71

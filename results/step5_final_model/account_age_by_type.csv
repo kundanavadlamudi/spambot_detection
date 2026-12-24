@@ -1,0 +1,14 @@
+dataset,account_type,accounts,median_account_age_days
+Cresci-17,traditional_spambots_4,1128,2386.0
+Cresci-15,TFP,469,1889.0
+Cresci-15,TWT,845,1837.0
+Cresci-15,E13,1481,1522.0
+Cresci-17,social_spambots_1,991,1412.0
+Cresci-17,genuine_accounts,3474,1404.0
+Cresci-17,social_spambots_3,464,1359.0
+Cresci-15,INT,1337,1254.0
+Cresci-17,traditional_spambots_1,1000,1253.0
+Cresci-15,FSF,1169,1020.0
+Cresci-17,traditional_spambots_2,100,651.0
+Cresci-17,social_spambots_2,3457,643.0
+Cresci-17,traditional_spambots_3,403,430.0

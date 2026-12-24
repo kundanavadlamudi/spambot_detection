@@ -1,0 +1,7 @@
+dataset,feature_set,n_features,accuracy,accuracy_std,f1,roc_auc
+Cresci-15,All features,29,99.0,0.16,99.21,99.95
+Cresci-15,No tweet counts,26,98.96,0.18,99.18,99.93
+Cresci-15,Robust,19,98.19,0.32,98.56,99.77
+Cresci-17,All features,29,99.16,0.13,99.38,99.9
+Cresci-17,No tweet counts,26,99.09,0.12,99.34,99.89
+Cresci-17,Robust,19,97.98,0.2,98.52,99.51

@@ -1,0 +1,7 @@
+feature_set,method,recall_at_5pct_fpr,test_human_fpr_at_5,recall_at_1pct_fpr,test_human_fpr_at_1,auc_vs_test_humans
+F26 (current final),IsolationForest (humans only),9.08,5.77,0.46,1.84,70.49
+F26 (current final),hybrid (max of both),81.57,6.67,54.79,1.43,95.11
+F26 (current final),supervised LightGBM,87.26,5.85,68.49,1.25,96.29
+P17+NEW (profile-only),IsolationForest (humans only),17.21,6.11,1.29,1.54,74.26
+P17+NEW (profile-only),hybrid (max of both),67.2,5.96,45.89,1.58,93.56
+P17+NEW (profile-only),supervised LightGBM,73.22,5.68,55.72,1.43,93.93

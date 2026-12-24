@@ -1,0 +1,6 @@
+model,All features,Mutual information,RFE,RF importance
+CatBoost,99.38,99.24,99.33,99.33
+LightGBM,99.48,99.32,99.38,99.37
+Logistic Regression,96.9,96.28,96.35,95.84
+Random Forest,99.34,99.21,99.32,99.32
+XGBoost,99.36,99.29,99.31,99.33

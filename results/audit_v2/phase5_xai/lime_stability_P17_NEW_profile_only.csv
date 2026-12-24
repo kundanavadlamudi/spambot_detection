@@ -1,0 +1,16 @@
+model,outcome,top5_jaccard_across_seeds
+P17_NEW_profile_only,TP bot,0.7777777777777777
+P17_NEW_profile_only,TP bot,0.7777777777777777
+P17_NEW_profile_only,TP bot,0.7777777777777777
+P17_NEW_profile_only,TP bot,0.7777777777777777
+P17_NEW_profile_only,TP bot,0.7777777777777777
+P17_NEW_profile_only,TN human,0.6666666666666666
+P17_NEW_profile_only,TN human,0.7777777777777777
+P17_NEW_profile_only,TN human,0.7777777777777777
+P17_NEW_profile_only,TN human,0.5873015873015873
+P17_NEW_profile_only,FP human flagged,0.7777777777777777
+P17_NEW_profile_only,FP human flagged,0.6666666666666666
+P17_NEW_profile_only,FP human flagged,0.7777777777777777
+P17_NEW_profile_only,FN bot missed,0.5079365079365079
+P17_NEW_profile_only,FN bot missed,0.7777777777777777
+P17_NEW_profile_only,FN bot missed,0.6666666666666666

@@ -1,0 +1,2 @@
+cv_type,accuracy,f1,roc_auc
+StratifiedGroupKFold (identical vectors kept together),98.89,99.17,99.86

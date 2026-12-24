@@ -1,0 +1,16 @@
+model,outcome,top5_jaccard_across_seeds
+F26_current,TP bot,1.0
+F26_current,TP bot,1.0
+F26_current,TP bot,1.0
+F26_current,TP bot,1.0
+F26_current,TP bot,0.7777777777777777
+F26_current,TN human,0.7777777777777777
+F26_current,TN human,0.6666666666666666
+F26_current,TN human,1.0
+F26_current,TN human,1.0
+F26_current,TN human,0.5079365079365079
+F26_current,FP human flagged,0.7777777777777777
+F26_current,FP human flagged,0.7777777777777777
+F26_current,FN bot missed,1.0
+F26_current,FN bot missed,0.7777777777777777
+F26_current,FN bot missed,0.7777777777777777

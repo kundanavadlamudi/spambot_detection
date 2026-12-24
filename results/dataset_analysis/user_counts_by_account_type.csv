@@ -1,0 +1,15 @@
+dataset,account_type,label,user_count
+cresci15,E13,human,1481
+cresci15,FSF,bot,1169
+cresci15,INT,bot,1337
+cresci15,TFP,human,469
+cresci15,TWT,bot,845
+cresci17,fake_followers,bot,3351
+cresci17,genuine_accounts,human,3474
+cresci17,social_spambots_1,bot,991
+cresci17,social_spambots_2,bot,3457
+cresci17,social_spambots_3,bot,464
+cresci17,traditional_spambots_1,bot,1000
+cresci17,traditional_spambots_2,bot,100
+cresci17,traditional_spambots_3,bot,403
+cresci17,traditional_spambots_4,bot,1128

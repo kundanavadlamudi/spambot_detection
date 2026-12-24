@@ -1,0 +1,14 @@
+dataset_source,account_type,followers_friends_ratio,favourites_count,statuses_count,listed_count,account_age_days,description_length,has_banner,has_url,username_digit_ratio,accounts,share_zero_favourites,share_with_tweets
+Cresci-15,E13,0.454,29.0,992.0,1.0,1522.0,80.0,1.0,0.0,0.0,1481,0.102,1.0
+Cresci-15,FSF,0.046,0.0,20.0,0.0,1020.0,61.0,0.0,0.0,0.0,1169,0.944,0.991
+Cresci-15,INT,0.044,0.0,36.0,0.0,1254.0,56.0,0.0,0.0,0.0,1337,0.981,0.991
+Cresci-15,TFP,0.45,7.0,498.0,1.0,1889.0,59.0,0.0,0.0,0.0,469,0.205,0.991
+Cresci-15,TWT,0.015,0.0,10.0,0.0,1837.0,0.0,0.0,0.0,0.0,845,0.683,0.85
+Cresci-17,genuine_accounts,1.026,1286.0,6609.0,2.0,1403.5,51.0,1.0,0.0,0.0,3474,0.009,0.312
+Cresci-17,social_spambots_1,0.701,0.0,138.0,0.0,1412.0,57.0,0.0,0.0,0.0,991,0.915,1.0
+Cresci-17,social_spambots_2,0.122,0.0,56.0,0.0,643.0,0.0,0.0,0.0,0.0,3457,0.988,1.0
+Cresci-17,social_spambots_3,0.533,1.0,11647.5,4.5,1359.0,62.0,0.0,1.0,0.0,464,0.364,1.0
+Cresci-17,traditional_spambots_1,0.267,0.0,16.0,1.0,1254.0,0.0,0.0,0.0,0.0,1000,0.898,1.0
+Cresci-17,traditional_spambots_2,0.921,0.0,773.0,2.0,651.0,103.5,1.0,1.0,0.333,100,0.99,0.0
+Cresci-17,traditional_spambots_3,0.573,1.0,6545.0,7.0,430.0,120.0,1.0,1.0,0.0,403,0.462,0.0
+Cresci-17,traditional_spambots_4,1.134,0.0,31.0,12.0,2386.0,114.0,1.0,1.0,0.0,1128,1.0,0.0

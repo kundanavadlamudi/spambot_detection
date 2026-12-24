@@ -1,0 +1,5 @@
+feature_set,n_features,identity_auc_all,identity_auc_humans_only
+29 features,29,1.0,1.0
+26 features,26,1.0,1.0
+19 profile-only,19,0.9902,0.9343
+"17 profile-only, no age",17,0.9825,0.9005

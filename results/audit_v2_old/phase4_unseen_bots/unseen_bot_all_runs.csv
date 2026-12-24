@@ -1,0 +1,181 @@
+feature_set,held_out_type,n_held_out,seed,method,recall_at_5pct_fpr,test_human_fpr_at_5,recall_at_1pct_fpr,test_human_fpr_at_1,auc_vs_test_humans
+F26 (current final),FSF,1169,0,supervised LightGBM,100.0,5.71,99.66,0.92,99.88
+F26 (current final),FSF,1169,0,IsolationForest (humans only),1.63,5.71,0.0,2.4,59.27
+F26 (current final),FSF,1169,0,hybrid (max of both),100.0,6.08,97.26,1.75,99.41
+F26 (current final),FSF,1169,1,supervised LightGBM,100.0,5.07,98.63,0.83,99.93
+F26 (current final),FSF,1169,1,IsolationForest (humans only),1.63,5.25,0.0,0.92,56.19
+F26 (current final),FSF,1169,1,hybrid (max of both),99.91,5.44,94.78,0.55,99.76
+F26 (current final),FSF,1169,2,supervised LightGBM,100.0,5.62,99.14,1.47,99.86
+F26 (current final),FSF,1169,2,IsolationForest (humans only),1.63,6.18,0.0,2.49,56.41
+F26 (current final),FSF,1169,2,hybrid (max of both),100.0,6.36,94.78,1.2,99.31
+F26 (current final),INT,1337,0,supervised LightGBM,99.33,5.44,93.94,1.47,99.68
+F26 (current final),INT,1337,0,IsolationForest (humans only),0.15,5.71,0.0,2.4,50.29
+F26 (current final),INT,1337,0,hybrid (max of both),98.43,6.18,89.3,1.94,99.08
+F26 (current final),INT,1337,1,supervised LightGBM,99.33,5.07,96.41,1.29,99.73
+F26 (current final),INT,1337,1,IsolationForest (humans only),0.07,5.25,0.0,0.92,46.74
+F26 (current final),INT,1337,1,hybrid (max of both),98.73,5.71,94.91,1.2,99.48
+F26 (current final),INT,1337,2,supervised LightGBM,99.63,6.08,91.92,1.57,99.65
+F26 (current final),INT,1337,2,IsolationForest (humans only),0.15,6.18,0.0,2.49,46.91
+F26 (current final),INT,1337,2,hybrid (max of both),97.53,6.36,88.93,1.66,99.3
+F26 (current final),TWT,845,0,supervised LightGBM,92.9,6.73,72.31,1.01,97.48
+F26 (current final),TWT,845,0,IsolationForest (humans only),7.93,5.71,0.12,2.4,71.34
+F26 (current final),TWT,845,0,hybrid (max of both),89.23,6.45,54.79,1.94,95.79
+F26 (current final),TWT,845,1,supervised LightGBM,88.17,4.15,49.94,0.83,96.95
+F26 (current final),TWT,845,1,IsolationForest (humans only),8.17,5.25,0.0,0.92,70.22
+F26 (current final),TWT,845,1,hybrid (max of both),77.63,4.7,37.63,0.37,95.01
+F26 (current final),TWT,845,2,supervised LightGBM,91.01,4.7,77.4,1.11,97.38
+F26 (current final),TWT,845,2,IsolationForest (humans only),8.99,6.18,0.71,2.49,70.4
+F26 (current final),TWT,845,2,hybrid (max of both),87.69,5.53,51.48,1.47,95.5
+F26 (current final),social_spambots_1,991,0,supervised LightGBM,97.98,5.99,97.07,1.84,99.43
+F26 (current final),social_spambots_1,991,0,IsolationForest (humans only),20.28,5.71,1.11,2.4,81.31
+F26 (current final),social_spambots_1,991,0,hybrid (max of both),97.98,6.36,95.96,1.57,98.97
+F26 (current final),social_spambots_1,991,1,supervised LightGBM,97.88,4.79,95.56,0.92,99.53
+F26 (current final),social_spambots_1,991,1,IsolationForest (humans only),15.04,5.25,0.3,0.92,81.47
+F26 (current final),social_spambots_1,991,1,hybrid (max of both),97.88,4.88,91.93,0.65,99.35
+F26 (current final),social_spambots_1,991,2,supervised LightGBM,98.39,5.25,96.67,1.47,99.57
+F26 (current final),social_spambots_1,991,2,IsolationForest (humans only),17.66,6.18,1.72,2.49,77.57
+F26 (current final),social_spambots_1,991,2,hybrid (max of both),98.39,7.0,94.15,1.29,99.24
+F26 (current final),social_spambots_2,3457,0,supervised LightGBM,48.31,5.53,1.27,0.92,93.08
+F26 (current final),social_spambots_2,3457,0,IsolationForest (humans only),0.12,5.71,0.06,2.4,81.08
+F26 (current final),social_spambots_2,3457,0,hybrid (max of both),2.6,6.45,0.9,1.94,87.47
+F26 (current final),social_spambots_2,3457,1,supervised LightGBM,88.28,4.33,4.54,0.65,97.16
+F26 (current final),social_spambots_2,3457,1,IsolationForest (humans only),0.12,5.25,0.06,0.92,81.7
+F26 (current final),social_spambots_2,3457,1,hybrid (max of both),44.46,5.44,1.56,0.65,94.07
+F26 (current final),social_spambots_2,3457,2,supervised LightGBM,84.73,6.18,2.0,1.66,95.38
+F26 (current final),social_spambots_2,3457,2,IsolationForest (humans only),0.12,6.18,0.09,2.49,84.28
+F26 (current final),social_spambots_2,3457,2,hybrid (max of both),33.53,7.37,1.53,1.47,91.19
+F26 (current final),social_spambots_3,464,0,supervised LightGBM,99.14,5.71,95.91,1.29,99.45
+F26 (current final),social_spambots_3,464,0,IsolationForest (humans only),11.85,5.71,2.8,2.4,88.48
+F26 (current final),social_spambots_3,464,0,hybrid (max of both),97.84,6.08,85.78,1.57,98.6
+F26 (current final),social_spambots_3,464,1,supervised LightGBM,98.92,6.08,95.69,0.74,99.66
+F26 (current final),social_spambots_3,464,1,IsolationForest (humans only),12.5,5.25,1.94,0.92,89.64
+F26 (current final),social_spambots_3,464,1,hybrid (max of both),97.84,5.25,85.13,0.46,99.46
+F26 (current final),social_spambots_3,464,2,supervised LightGBM,99.14,5.99,95.91,1.47,99.57
+F26 (current final),social_spambots_3,464,2,IsolationForest (humans only),17.03,6.18,3.02,2.49,89.31
+F26 (current final),social_spambots_3,464,2,hybrid (max of both),98.49,6.36,93.32,1.29,98.77
+F26 (current final),traditional_spambots_1,1000,0,supervised LightGBM,100.0,4.79,98.3,1.01,99.84
+F26 (current final),traditional_spambots_1,1000,0,IsolationForest (humans only),57.5,5.71,7.5,2.4,93.17
+F26 (current final),traditional_spambots_1,1000,0,hybrid (max of both),100.0,6.45,88.2,1.57,99.24
+F26 (current final),traditional_spambots_1,1000,1,supervised LightGBM,100.0,5.53,96.8,0.74,99.89
+F26 (current final),traditional_spambots_1,1000,1,IsolationForest (humans only),58.1,5.25,4.3,0.92,93.78
+F26 (current final),traditional_spambots_1,1000,1,hybrid (max of both),99.1,4.79,88.3,0.46,99.68
+F26 (current final),traditional_spambots_1,1000,2,supervised LightGBM,100.0,5.81,95.8,1.11,99.74
+F26 (current final),traditional_spambots_1,1000,2,IsolationForest (humans only),58.8,6.18,16.3,2.49,93.04
+F26 (current final),traditional_spambots_1,1000,2,hybrid (max of both),99.9,7.0,85.2,1.29,99.07
+F26 (current final),traditional_spambots_2,100,0,supervised LightGBM,100.0,5.44,79.0,1.11,99.16
+F26 (current final),traditional_spambots_2,100,0,IsolationForest (humans only),0.0,5.71,0.0,2.4,90.69
+F26 (current final),traditional_spambots_2,100,0,hybrid (max of both),98.0,5.9,4.0,1.57,97.36
+F26 (current final),traditional_spambots_2,100,1,supervised LightGBM,98.0,4.98,31.0,0.65,98.64
+F26 (current final),traditional_spambots_2,100,1,IsolationForest (humans only),0.0,5.25,0.0,0.92,89.34
+F26 (current final),traditional_spambots_2,100,1,hybrid (max of both),96.0,5.53,0.0,0.46,97.07
+F26 (current final),traditional_spambots_2,100,2,supervised LightGBM,100.0,5.81,96.0,1.29,99.38
+F26 (current final),traditional_spambots_2,100,2,IsolationForest (humans only),0.0,6.18,0.0,2.49,91.8
+F26 (current final),traditional_spambots_2,100,2,hybrid (max of both),98.0,6.45,70.0,1.57,98.07
+F26 (current final),traditional_spambots_3,403,0,supervised LightGBM,44.67,4.7,23.33,1.38,80.28
+F26 (current final),traditional_spambots_3,403,0,IsolationForest (humans only),2.73,5.71,0.74,2.4,71.12
+F26 (current final),traditional_spambots_3,403,0,hybrid (max of both),36.48,6.36,18.36,2.21,79.84
+F26 (current final),traditional_spambots_3,403,1,supervised LightGBM,44.17,5.99,23.08,1.2,75.85
+F26 (current final),traditional_spambots_3,403,1,IsolationForest (humans only),2.73,5.25,0.74,0.92,71.82
+F26 (current final),traditional_spambots_3,403,1,hybrid (max of both),38.21,5.81,18.61,0.65,78.62
+F26 (current final),traditional_spambots_3,403,2,supervised LightGBM,42.43,5.62,18.11,1.47,83.34
+F26 (current final),traditional_spambots_3,403,2,IsolationForest (humans only),4.22,6.18,0.99,2.49,70.68
+F26 (current final),traditional_spambots_3,403,2,hybrid (max of both),33.75,6.27,18.36,1.38,80.0
+F26 (current final),traditional_spambots_4,1128,0,supervised LightGBM,100.0,6.27,63.65,1.29,98.89
+F26 (current final),traditional_spambots_4,1128,0,IsolationForest (humans only),0.0,5.71,0.0,2.4,21.8
+F26 (current final),traditional_spambots_4,1128,0,hybrid (max of both),96.28,6.18,28.81,1.66,96.94
+F26 (current final),traditional_spambots_4,1128,1,supervised LightGBM,99.56,5.25,5.05,0.74,98.15
+F26 (current final),traditional_spambots_4,1128,1,IsolationForest (humans only),0.0,5.25,0.0,0.92,20.1
+F26 (current final),traditional_spambots_4,1128,1,hybrid (max of both),78.01,5.44,0.18,0.46,95.59
+F26 (current final),traditional_spambots_4,1128,2,supervised LightGBM,100.0,5.9,50.71,1.66,98.3
+F26 (current final),traditional_spambots_4,1128,2,IsolationForest (humans only),0.27,6.18,0.0,2.49,24.02
+F26 (current final),traditional_spambots_4,1128,2,hybrid (max of both),92.91,6.45,0.44,1.2,95.7
+P17+NEW (profile-only),FSF,1169,0,supervised LightGBM,99.83,5.81,96.49,1.29,99.7
+P17+NEW (profile-only),FSF,1169,0,IsolationForest (humans only),1.63,5.9,0.26,1.75,67.16
+P17+NEW (profile-only),FSF,1169,0,hybrid (max of both),98.29,5.99,95.64,2.3,99.24
+P17+NEW (profile-only),FSF,1169,1,supervised LightGBM,99.91,5.71,98.03,1.94,99.7
+P17+NEW (profile-only),FSF,1169,1,IsolationForest (humans only),1.63,5.62,0.34,1.94,74.83
+P17+NEW (profile-only),FSF,1169,1,hybrid (max of both),99.66,5.62,95.12,1.2,99.39
+P17+NEW (profile-only),FSF,1169,2,supervised LightGBM,100.0,6.27,96.75,1.11,99.75
+P17+NEW (profile-only),FSF,1169,2,IsolationForest (humans only),2.22,6.82,0.34,0.92,64.66
+P17+NEW (profile-only),FSF,1169,2,hybrid (max of both),99.49,6.18,93.93,1.29,99.26
+P17+NEW (profile-only),INT,1337,0,supervised LightGBM,90.73,5.53,88.48,1.57,98.28
+P17+NEW (profile-only),INT,1337,0,IsolationForest (humans only),0.3,5.9,0.0,1.75,64.27
+P17+NEW (profile-only),INT,1337,0,hybrid (max of both),88.86,6.08,88.41,2.4,97.29
+P17+NEW (profile-only),INT,1337,1,supervised LightGBM,95.21,5.9,90.43,1.75,99.09
+P17+NEW (profile-only),INT,1337,1,IsolationForest (humans only),0.3,5.62,0.07,1.94,70.9
+P17+NEW (profile-only),INT,1337,1,hybrid (max of both),93.04,5.99,88.48,1.01,98.56
+P17+NEW (profile-only),INT,1337,2,supervised LightGBM,95.74,6.27,88.63,1.2,99.19
+P17+NEW (profile-only),INT,1337,2,IsolationForest (humans only),0.67,6.82,0.0,0.92,57.91
+P17+NEW (profile-only),INT,1337,2,hybrid (max of both),93.04,6.18,87.81,1.11,98.52
+P17+NEW (profile-only),TWT,845,0,supervised LightGBM,92.66,4.52,79.64,1.2,98.03
+P17+NEW (profile-only),TWT,845,0,IsolationForest (humans only),21.18,5.9,1.54,1.75,82.83
+P17+NEW (profile-only),TWT,845,0,hybrid (max of both),87.93,5.53,75.74,2.4,96.77
+P17+NEW (profile-only),TWT,845,1,supervised LightGBM,93.14,5.35,77.51,1.75,97.73
+P17+NEW (profile-only),TWT,845,1,IsolationForest (humans only),23.67,5.62,3.43,1.94,85.58
+P17+NEW (profile-only),TWT,845,1,hybrid (max of both),88.88,5.53,67.81,1.11,96.68
+P17+NEW (profile-only),TWT,845,2,supervised LightGBM,94.67,6.08,88.52,1.29,98.51
+P17+NEW (profile-only),TWT,845,2,IsolationForest (humans only),26.39,6.82,2.49,0.92,82.93
+P17+NEW (profile-only),TWT,845,2,hybrid (max of both),92.9,6.27,74.32,1.01,97.66
+P17+NEW (profile-only),social_spambots_1,991,0,supervised LightGBM,91.62,4.52,81.94,1.38,97.06
+P17+NEW (profile-only),social_spambots_1,991,0,IsolationForest (humans only),4.94,5.9,0.5,1.75,63.94
+P17+NEW (profile-only),social_spambots_1,991,0,hybrid (max of both),87.29,5.25,69.12,2.76,95.76
+P17+NEW (profile-only),social_spambots_1,991,1,supervised LightGBM,91.22,7.19,77.9,2.3,96.83
+P17+NEW (profile-only),social_spambots_1,991,1,IsolationForest (humans only),4.04,5.62,0.3,1.94,64.5
+P17+NEW (profile-only),social_spambots_1,991,1,hybrid (max of both),88.5,5.9,68.31,1.38,95.7
+P17+NEW (profile-only),social_spambots_1,991,2,supervised LightGBM,91.22,6.08,74.87,1.01,96.83
+P17+NEW (profile-only),social_spambots_1,991,2,IsolationForest (humans only),6.16,6.82,0.5,0.92,67.55
+P17+NEW (profile-only),social_spambots_1,991,2,hybrid (max of both),89.2,6.08,37.94,1.2,95.51
+P17+NEW (profile-only),social_spambots_2,3457,0,supervised LightGBM,8.3,4.79,1.13,0.92,85.88
+P17+NEW (profile-only),social_spambots_2,3457,0,IsolationForest (humans only),7.32,5.9,0.0,1.75,78.12
+P17+NEW (profile-only),social_spambots_2,3457,0,hybrid (max of both),2.34,5.35,1.1,2.03,77.82
+P17+NEW (profile-only),social_spambots_2,3457,1,supervised LightGBM,29.51,5.35,6.48,1.84,88.05
+P17+NEW (profile-only),social_spambots_2,3457,1,IsolationForest (humans only),9.75,5.62,0.09,1.94,84.12
+P17+NEW (profile-only),social_spambots_2,3457,1,hybrid (max of both),16.84,5.44,3.59,1.47,82.75
+P17+NEW (profile-only),social_spambots_2,3457,2,supervised LightGBM,31.27,7.1,2.0,1.38,88.54
+P17+NEW (profile-only),social_spambots_2,3457,2,IsolationForest (humans only),9.26,6.82,0.0,0.92,83.42
+P17+NEW (profile-only),social_spambots_2,3457,2,hybrid (max of both),13.45,7.0,1.1,1.38,82.87
+P17+NEW (profile-only),social_spambots_3,464,0,supervised LightGBM,29.96,4.98,2.8,1.01,91.14
+P17+NEW (profile-only),social_spambots_3,464,0,IsolationForest (humans only),4.96,5.9,1.72,1.75,75.97
+P17+NEW (profile-only),social_spambots_3,464,0,hybrid (max of both),10.78,6.27,3.02,2.4,84.9
+P17+NEW (profile-only),social_spambots_3,464,1,supervised LightGBM,85.99,5.71,34.27,2.12,95.3
+P17+NEW (profile-only),social_spambots_3,464,1,IsolationForest (humans only),3.66,5.62,1.72,1.94,76.4
+P17+NEW (profile-only),social_spambots_3,464,1,hybrid (max of both),63.36,6.18,9.91,1.11,92.53
+P17+NEW (profile-only),social_spambots_3,464,2,supervised LightGBM,83.84,5.53,5.39,1.38,94.79
+P17+NEW (profile-only),social_spambots_3,464,2,IsolationForest (humans only),4.09,6.82,1.51,0.92,73.59
+P17+NEW (profile-only),social_spambots_3,464,2,hybrid (max of both),41.59,5.9,3.45,1.2,90.96
+P17+NEW (profile-only),traditional_spambots_1,1000,0,supervised LightGBM,98.3,5.81,90.2,1.01,99.19
+P17+NEW (profile-only),traditional_spambots_1,1000,0,IsolationForest (humans only),44.0,5.9,3.2,1.75,88.11
+P17+NEW (profile-only),traditional_spambots_1,1000,0,hybrid (max of both),96.1,5.9,81.5,2.21,98.55
+P17+NEW (profile-only),traditional_spambots_1,1000,1,supervised LightGBM,98.0,5.44,94.0,1.57,99.33
+P17+NEW (profile-only),traditional_spambots_1,1000,1,IsolationForest (humans only),42.2,5.62,2.0,1.94,88.55
+P17+NEW (profile-only),traditional_spambots_1,1000,1,hybrid (max of both),97.1,6.08,91.5,1.38,98.97
+P17+NEW (profile-only),traditional_spambots_1,1000,2,supervised LightGBM,98.6,5.53,92.1,1.11,99.39
+P17+NEW (profile-only),traditional_spambots_1,1000,2,IsolationForest (humans only),49.0,6.82,2.6,0.92,88.64
+P17+NEW (profile-only),traditional_spambots_1,1000,2,hybrid (max of both),97.3,5.81,83.4,1.01,98.9
+P17+NEW (profile-only),traditional_spambots_2,100,0,supervised LightGBM,23.0,5.44,12.0,1.2,87.96
+P17+NEW (profile-only),traditional_spambots_2,100,0,IsolationForest (humans only),42.0,5.9,0.0,1.75,93.61
+P17+NEW (profile-only),traditional_spambots_2,100,0,hybrid (max of both),14.0,5.81,8.0,2.4,89.36
+P17+NEW (profile-only),traditional_spambots_2,100,1,supervised LightGBM,13.0,5.9,9.0,1.75,84.59
+P17+NEW (profile-only),traditional_spambots_2,100,1,IsolationForest (humans only),26.0,5.62,0.0,1.94,91.89
+P17+NEW (profile-only),traditional_spambots_2,100,1,hybrid (max of both),12.0,6.18,1.0,1.47,85.88
+P17+NEW (profile-only),traditional_spambots_2,100,2,supervised LightGBM,40.0,5.9,3.0,1.11,91.9
+P17+NEW (profile-only),traditional_spambots_2,100,2,IsolationForest (humans only),55.0,6.82,0.0,0.92,93.5
+P17+NEW (profile-only),traditional_spambots_2,100,2,hybrid (max of both),13.0,5.71,0.0,1.2,89.81
+P17+NEW (profile-only),traditional_spambots_3,403,0,supervised LightGBM,39.21,4.61,23.57,1.01,74.96
+P17+NEW (profile-only),traditional_spambots_3,403,0,IsolationForest (humans only),36.72,5.9,2.73,1.75,89.67
+P17+NEW (profile-only),traditional_spambots_3,403,0,hybrid (max of both),42.18,5.53,21.34,2.21,88.88
+P17+NEW (profile-only),traditional_spambots_3,403,1,supervised LightGBM,39.95,5.44,21.84,1.84,82.34
+P17+NEW (profile-only),traditional_spambots_3,403,1,IsolationForest (humans only),43.42,5.62,10.42,1.94,91.89
+P17+NEW (profile-only),traditional_spambots_3,403,1,hybrid (max of both),52.85,6.18,21.34,1.2,91.46
+P17+NEW (profile-only),traditional_spambots_3,403,2,supervised LightGBM,44.91,6.54,21.09,1.38,77.48
+P17+NEW (profile-only),traditional_spambots_3,403,2,IsolationForest (humans only),44.67,6.82,2.98,0.92,90.04
+P17+NEW (profile-only),traditional_spambots_3,403,2,hybrid (max of both),46.9,6.08,19.85,1.2,89.68
+P17+NEW (profile-only),traditional_spambots_4,1128,0,supervised LightGBM,99.82,5.07,84.66,1.11,99.23
+P17+NEW (profile-only),traditional_spambots_4,1128,0,IsolationForest (humans only),0.27,5.9,0.0,1.75,33.17
+P17+NEW (profile-only),traditional_spambots_4,1128,0,hybrid (max of both),97.61,5.81,59.93,2.3,98.21
+P17+NEW (profile-only),traditional_spambots_4,1128,1,supervised LightGBM,97.61,5.53,75.71,2.49,98.27
+P17+NEW (profile-only),traditional_spambots_4,1128,1,IsolationForest (humans only),0.27,5.62,0.0,1.94,30.83
+P17+NEW (profile-only),traditional_spambots_4,1128,1,hybrid (max of both),93.62,6.18,19.33,1.11,97.12
+P17+NEW (profile-only),traditional_spambots_4,1128,2,supervised LightGBM,99.47,6.45,53.1,0.92,98.75
+P17+NEW (profile-only),traditional_spambots_4,1128,2,IsolationForest (humans only),0.53,6.82,0.0,0.92,29.38
+P17+NEW (profile-only),traditional_spambots_4,1128,2,hybrid (max of both),97.87,6.73,4.7,1.01,97.61

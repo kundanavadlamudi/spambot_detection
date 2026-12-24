@@ -1,0 +1,7 @@
+model,check,value
+F26_current,SHAP additivity max abs error (log-odds),0.0
+F26_current,LIME top-5 Jaccard across 3 seeds (mean),0.856
+F26_current,LIME local fidelity R2 (mean),0.382
+F26_current,SHAP-vs-LIME Spearman of |importance| (mean),0.763
+F26_current,SHAP-vs-LIME top-5 overlap (mean),0.673
+F26_current,SHAP-vs-LIME sign agreement on top-3 SHAP features,0.974

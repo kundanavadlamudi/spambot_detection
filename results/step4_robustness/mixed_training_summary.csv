@@ -1,0 +1,9 @@
+direction,target_data_percent,accuracy,f1,bot_recall,human_recall,roc_auc
+Cresci-15 -> Cresci-17,0,57.86,55.99,39.16,98.45,91.39
+Cresci-15 -> Cresci-17,5,98.25,98.72,98.2,98.37,99.66
+Cresci-15 -> Cresci-17,10,98.59,98.97,98.43,98.95,99.75
+Cresci-15 -> Cresci-17,25,98.79,99.11,98.8,98.77,99.83
+Cresci-17 (clean) -> Cresci-15,0,87.51,90.33,92.24,79.38,93.96
+Cresci-17 (clean) -> Cresci-15,5,97.69,98.16,97.59,97.86,99.53
+Cresci-17 (clean) -> Cresci-15,10,98.15,98.54,98.19,98.1,99.71
+Cresci-17 (clean) -> Cresci-15,25,98.59,98.88,98.6,98.59,99.86

@@ -1,0 +1,5 @@
+version,model,rows,accuracy,f1,roc_auc
+with duplicates,LightGBM,16318,99.11,99.33,99.92
+with duplicates,Random Forest,16318,98.85,99.13,99.89
+duplicates removed,LightGBM,16318,99.11,99.33,99.92
+duplicates removed,Random Forest,16318,98.85,99.13,99.89

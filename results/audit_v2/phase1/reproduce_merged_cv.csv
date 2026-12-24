@@ -1,0 +1,3 @@
+feature_set,accuracy,f1,roc_auc
+29 features (All),98.95,99.21,99.86
+26 features (No tweet counts),98.92,99.19,99.86

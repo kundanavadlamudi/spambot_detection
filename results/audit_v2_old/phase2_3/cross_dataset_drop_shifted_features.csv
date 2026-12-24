@@ -1,0 +1,11 @@
+features_dropped,dropped,n_features_left,direction,accuracy,balanced_acc,f1,bot_recall,human_recall,roc_auc,oracle_threshold_bal_acc
+0,,23,C15 -> C17,42.22,57.64,27.35,15.88,99.4,89.07,83.2
+0,,23,C17 -> C15,87.79,87.13,90.28,89.64,84.62,91.38,87.52
+2,"favourites_count, favourites_per_status",21,C15 -> C17,41.31,56.92,25.47,14.65,99.19,84.27,78.59
+2,"favourites_count, favourites_per_status",21,C17 -> C15,68.8,72.98,69.84,57.15,88.82,87.68,82.22
+4,"favourites_count, favourites_per_status, statuses_count, followers_friends_ratio",19,C15 -> C17,40.56,56.39,23.75,13.52,99.25,86.54,80.21
+4,"favourites_count, favourites_per_status, statuses_count, followers_friends_ratio",19,C17 -> C15,69.59,73.33,71.1,59.18,87.49,85.87,79.51
+6,"favourites_count, favourites_per_status, statuses_count, followers_friends_ratio, ff_balance, followers_count",17,C15 -> C17,42.13,57.15,28.05,16.48,97.81,85.24,79.64
+6,"favourites_count, favourites_per_status, statuses_count, followers_friends_ratio, ff_balance, followers_count",17,C17 -> C15,76.34,78.74,78.83,69.68,87.79,89.36,83.71
+8,"favourites_count, favourites_per_status, statuses_count, followers_friends_ratio, ff_balance, followers_count, statuses_per_follower, has_banner",15,C15 -> C17,43.09,55.72,34.11,21.52,89.93,68.58,68.01
+8,"favourites_count, favourites_per_status, statuses_count, followers_friends_ratio, ff_balance, followers_count, statuses_per_follower, has_banner",15,C17 -> C15,46.67,55.72,33.75,21.49,89.95,69.46,65.99

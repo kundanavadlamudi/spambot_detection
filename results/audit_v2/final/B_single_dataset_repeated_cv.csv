@@ -1,0 +1,5 @@
+setting,feature_set,model,accuracy_mean,balanced_acc_mean,f1_mean,roc_auc_mean,human_recall_mean,bot_recall_mean,accuracy_std,balanced_acc_std,f1_std,roc_auc_std,human_recall_std,bot_recall_std,accuracy_lo95,balanced_acc_lo95,f1_lo95,roc_auc_lo95,human_recall_lo95,bot_recall_lo95,accuracy_hi95,balanced_acc_hi95,f1_hi95,roc_auc_hi95,human_recall_hi95,bot_recall_hi95
+Cresci-15 alone,F26 (corrected tweet features),LightGBM,98.99,99.02,99.2,99.92,99.15,98.9,0.27,0.23,0.21,0.04,0.3,0.43,98.46,98.6,98.77,99.85,98.55,97.96,99.25,99.24,99.4,99.97,99.65,99.35
+Cresci-15 alone,P17+NEW (profile-only),LightGBM,98.42,98.38,98.74,99.81,98.22,98.53,0.32,0.34,0.26,0.05,0.6,0.46,97.92,97.74,98.35,99.72,96.86,97.81,98.93,98.9,99.15,99.88,98.88,99.2
+Cresci-17 alone,F26 (corrected tweet features),LightGBM,99.06,99.04,99.31,99.9,98.99,99.09,0.19,0.24,0.14,0.04,0.56,0.31,98.77,98.59,99.1,99.83,97.95,98.48,99.3,99.36,99.49,99.95,99.57,99.42
+Cresci-17 alone,P17+NEW (profile-only),LightGBM,98.56,98.55,98.95,99.65,98.51,98.59,0.23,0.17,0.17,0.11,0.42,0.42,98.2,98.3,98.68,99.42,97.89,97.9,98.9,98.81,99.19,99.79,99.22,99.2

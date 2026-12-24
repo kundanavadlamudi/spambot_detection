@@ -1,0 +1,31 @@
+dataset,feature_set,held_out_bot_type,n_held_out_bots,bot_recall,human_recall,roc_auc
+Cresci-15,All features,FSF,1169,99.83,99.23,99.93
+Cresci-15,All features,INT,1337,90.65,99.49,99.75
+Cresci-15,All features,TWT,845,52.31,99.49,97.32
+Cresci-15,No tweet counts,FSF,1169,99.83,98.72,99.95
+Cresci-15,No tweet counts,INT,1337,91.02,99.49,99.72
+Cresci-15,No tweet counts,TWT,845,41.07,99.49,97.63
+Cresci-15,Robust,FSF,1169,99.91,98.21,99.88
+Cresci-15,Robust,INT,1337,99.63,97.69,99.89
+Cresci-15,Robust,TWT,845,41.54,99.23,97.65
+Cresci-17,All features,social_spambots_1,991,96.47,99.57,99.66
+Cresci-17,All features,social_spambots_2,3457,0.35,99.57,96.41
+Cresci-17,All features,social_spambots_3,464,94.61,99.42,99.6
+Cresci-17,All features,traditional_spambots_1,1000,96.6,99.42,99.82
+Cresci-17,All features,traditional_spambots_2,100,71.0,99.42,99.31
+Cresci-17,All features,traditional_spambots_3,403,16.38,99.57,82.86
+Cresci-17,All features,traditional_spambots_4,1128,1.77,99.42,98.17
+Cresci-17,No tweet counts,social_spambots_1,991,96.67,99.28,99.66
+Cresci-17,No tweet counts,social_spambots_2,3457,1.19,99.42,97.99
+Cresci-17,No tweet counts,social_spambots_3,464,92.24,99.42,99.5
+Cresci-17,No tweet counts,traditional_spambots_1,1000,96.6,99.28,99.87
+Cresci-17,No tweet counts,traditional_spambots_2,100,71.0,99.28,99.33
+Cresci-17,No tweet counts,traditional_spambots_3,403,15.14,99.57,79.85
+Cresci-17,No tweet counts,traditional_spambots_4,1128,5.85,99.42,97.82
+Cresci-17,Robust,social_spambots_1,991,72.05,97.84,97.46
+Cresci-17,Robust,social_spambots_2,3457,7.32,98.13,94.45
+Cresci-17,Robust,social_spambots_3,464,88.58,97.7,97.38
+Cresci-17,Robust,traditional_spambots_1,1000,53.9,97.99,94.69
+Cresci-17,Robust,traditional_spambots_2,100,2.0,97.7,89.61
+Cresci-17,Robust,traditional_spambots_3,403,4.47,98.85,51.35
+Cresci-17,Robust,traditional_spambots_4,1128,2.3,97.7,67.4
